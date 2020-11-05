@@ -6,9 +6,9 @@
 
 ## Helper Functions
 
-#### [Import-LockpathConfiguration](Import-LockpathConfiguration)
-#### [Remove-LockpathCredential](Remove-LockpathCredential)
-#### [Reset-LockpathConfiguration](Reset-LockpathConfiguration)
+##### [Import-LockpathConfiguration](Import-LockpathConfiguration)
+##### [Remove-LockpathCredential](Remove-LockpathCredential)
+##### [Reset-LockpathConfiguration](Reset-LockpathConfiguration)
 
 [Set-LockpathConfiguration](Set-LockpathConfiguration)
 
