@@ -1,5 +1,6 @@
-### Functions
+### Custom Functions
 [Find-LockpathField](Find-LockpathField)  
+### 1:1 Functions
 [Get-LockpathComponent](Get-LockpathComponent)  
 [Get-LockpathComponentByAlias](Get-LockpathComponentByAlias)  
 [Get-LockpathComponentList](Get-LockpathComponentList)  
