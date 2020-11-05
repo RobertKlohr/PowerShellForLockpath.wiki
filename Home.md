@@ -1,1 +1,53 @@
-Welcome to the PowerShellForLockpath wiki!
+# PowerShellForLockpath Module
+## Description
+PowerShellForLockpath is a PowerShell module that provides command-line interaction and automation for the Lockpath v5.7 API.
+## PowerShellForLockpath Cmdlets
+Find-LockpathField
+Get-LockpathComponent
+Get-LockpathComponentByAlias
+Get-LockpathComponentList
+Get-LockpathField
+Get-LockpathFieldList
+Get-LockpathFieldLookupReportColumns
+Get-LockpathGroup
+Get-LockpathGroups
+Get-LockpathGroupsDetails
+Get-LockpathRecord
+Get-LockpathRecordAttachment
+Get-LockpathRecordAttachments
+Get-LockpathRecordCount
+Get-LockpathRecordDetail
+Get-LockpathRecords
+Get-LockpathRecordsAvailableForLookup
+Get-LockpathRecordsDetails
+Get-LockpathReport
+Get-LockpathUser
+Get-LockpathUserCount
+Get-LockpathUsers
+Get-LockpathUsersDetails
+Get-LockpathWorkflow
+Get-LockpathWorkflows
+Import-LockpathConfiguration
+Import-LockpathFile
+New-LockpathGroup
+New-LockpathRecord
+New-LockpathUser
+Remove-LockpathCredential
+Remove-LockpathGroup
+Remove-LockpathRecord
+Remove-LockpathRecordAttachments
+Remove-LockpathUser
+Reset-LockpathConfiguration
+Send-LockpathAssessments
+Send-LockpathLogin
+Send-LockpathLogout
+Send-LockpathPing
+Set-LockpathConfiguration
+Set-LockpathCredential
+Set-LockpathGroup
+Set-LockpathRecord
+Set-LockpathRecordAttachments
+Set-LockpathRecordTransition
+Set-LockpathRecordVote
+Set-LockpathUser
+Show-LockpathConfiguration
