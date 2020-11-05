@@ -1,5 +1,5 @@
 ### Functions
-[Find-LockpathField](Find-LockpathField)(Find-LockpathField)
+[Find-LockpathField](Find-LockpathField)
 [Get-LockpathComponent](Get-LockpathComponent)
 [Get-LockpathComponentByAlias](Get-LockpathComponentByAlias)
 [Get-LockpathComponentList](Get-LockpathComponentList)
