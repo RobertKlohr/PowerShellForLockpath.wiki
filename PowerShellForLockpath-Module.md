@@ -1,5 +1,3 @@
-# PowerShellForLockpath Module
-
 ## Description
 
 PowerShellForLockpath is a PowerShell module that provides command-line interaction and automation for the Lockpath v5.7 API.
