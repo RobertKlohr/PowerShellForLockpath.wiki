@@ -1,7 +1,7 @@
 # Find-LockpathField
 
 ## SYNTAX
-test
+
 ## DESCRIPTION
 
 ## PARAMETERS
