@@ -1,7 +1,16 @@
-## Custom Functions
+## Custom Functions  
 [Find-LockpathField](Find-LockpathField)  
-## 1:1 Functions
-### Component Services
+## Helper Functions  
+[Import-LockpathConfiguration](Import-LockpathConfiguration)  
+[Remove-LockpathCredential](Remove-LockpathCredential)  
+[Reset-LockpathConfiguration](Reset-LockpathConfiguration)  
+[Set-LockpathConfiguration](Set-LockpathConfiguration)  
+[Set-LockpathCredential](Set-LockpathCredential)  
+[Show-LockpathConfiguration](Show-LockpathConfiguration)  
+## 1:1 Functions  
+### Assessment Services  
+[Send-LockpathAssessments](Send-LockpathAssessments)  
+### Component Services  
 [Get-LockpathComponent](Get-LockpathComponent)  
 [Get-LockpathComponentByAlias](Get-LockpathComponentByAlias)  
 [Get-LockpathComponentList](Get-LockpathComponentList)  
@@ -16,6 +25,7 @@
 [Get-LockpathRecords](Get-LockpathRecords)  
 [Get-LockpathRecordsAvailableForLookup](Get-LockpathRecordsAvailableForLookup)  
 [Get-LockpathRecordsDetails](Get-LockpathRecordsDetails)  
+[Import-LockpathFile](Import-LockpathFile)  
 [New-LockpathRecord](New-LockpathRecord)  
 [Remove-LockpathRecord](Remove-LockpathRecord)  
 [Remove-LockpathRecordAttachments](Remove-LockpathRecordAttachments)  
@@ -23,7 +33,7 @@
 [Set-LockpathRecordAttachments](Set-LockpathRecordAttachments)  
 [Set-LockpathRecordTransition](Set-LockpathRecordTransition)  
 [Set-LockpathRecordVote](Set-LockpathRecordVote)  
-### Security Services
+### Security Services  
 [Get-LockpathGroup](Get-LockpathGroup)  
 [Get-LockpathGroups](Get-LockpathGroups)  
 [Get-LockpathGroupsDetails](Get-LockpathGroupsDetails)  
@@ -42,15 +52,5 @@
 [Send-LockpathPing](Send-LockpathPing)  
 [Set-LockpathGroup](Set-LockpathGroup)  
 [Set-LockpathUser](Set-LockpathUser)  
-### Assessment Services
-[Send-LockpathAssessments](Send-LockpathAssessments)  
-### Reporting Services
+### Reporting Services  
 [Get-LockpathReport](Get-LockpathReport)  
-
-[Import-LockpathConfiguration](Import-LockpathConfiguration)  
-[Import-LockpathFile](Import-LockpathFile)  
-[Remove-LockpathCredential](Remove-LockpathCredential)  
-[Reset-LockpathConfiguration](Reset-LockpathConfiguration)  
-[Set-LockpathConfiguration](Set-LockpathConfiguration)  
-[Set-LockpathCredential](Set-LockpathCredential)  
-[Show-LockpathConfiguration](Show-LockpathConfiguration)  
