@@ -2,8 +2,10 @@
 ## Description
 PowerShellForLockpath is a PowerShell module that provides command-line interaction and automation for the Lockpath v5.7 API.
 ## Custom PowerShellForLockpath Cmdlets
+The custom cmdlets provide functions provide additional functionality by grouping the 1:1 cmdlets with additional logic. 
 ### [Find-LockpathField](Find-LockpathField)  
 ## 1:1 PowerShellForLockpath Cmdlets
+The 1:1 cmdlets mirror the Lockpath API without any alteration to the request input or response output.
 ### [Get-LockpathComponent](Get-LockpathComponent)  
 ### [Get-LockpathComponentByAlias](Get-LockpathComponentByAlias)  
 ### [Get-LockpathComponentList](Get-LockpathComponentList)  
