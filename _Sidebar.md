@@ -33,6 +33,8 @@
 [Set-LockpathRecordAttachments](Set-LockpathRecordAttachments)  
 [Set-LockpathRecordTransition](Set-LockpathRecordTransition)  
 [Set-LockpathRecordVote](Set-LockpathRecordVote)  
+### Reporting Services  
+[Get-LockpathReport](Get-LockpathReport)  
 ### Security Services  
 [Get-LockpathGroup](Get-LockpathGroup)  
 [Get-LockpathGroups](Get-LockpathGroups)  
@@ -52,5 +54,3 @@
 [Send-LockpathPing](Send-LockpathPing)  
 [Set-LockpathGroup](Set-LockpathGroup)  
 [Set-LockpathUser](Set-LockpathUser)  
-### Reporting Services  
-[Get-LockpathReport](Get-LockpathReport)  
