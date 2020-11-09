@@ -6,9 +6,13 @@ PowerShellForLockpath is a PowerShell module that provides command-line interact
 
 ### Custom Cmdlets
 
-The custom cmdlets provide functions provide additional functionality by utilizing one or more of the 1:1 cmdlets along with with additional logic to extend the existing Lockpath API calls into a single PowerShell cmdlet.
+The custom cmdlets provide functions provide additional functionality by utilizing one or more of the 1:1 cmdlets along with with additional logic to extend the existing API calls into a single PowerShell cmdlet.
 
 #### [Find-LockpathField](Find-LockpathField)
+
+#### [Get-LockpathGroupsDetails](Get-LockpathGroupsDetails)
+
+#### [Get-LockpathUsersDetails](Get-LockpathUsersDetails)
 
 ### Helper Cmdlets
 
@@ -28,7 +32,7 @@ The helper cmdlets provide administrative functionality for the module.
 
 ### 1:1 Cmdlets
 
-The 1:1 cmdlets mirror the Lockpath API without any alteration to the request input or response output.
+The 1:1 cmdlets mirror the native API requests without any alteration to the request input or response output.
 
 ### Assessment Services Cmdlets
 
@@ -80,6 +84,10 @@ The 1:1 cmdlets mirror the Lockpath API without any alteration to the request in
 
 #### [Set-LockpathRecordVote](Set-LockpathRecordVote)
 
+#### [Get-LockpathWorkflow](Get-LockpathWorkflow)
+
+#### [Get-LockpathWorkflows](Get-LockpathWorkflows)
+
 ### Reporting Cmdlets
 
 #### [Get-LockpathReport](Get-LockpathReport)
@@ -90,19 +98,11 @@ The 1:1 cmdlets mirror the Lockpath API without any alteration to the request in
 
 #### [Get-LockpathGroups](Get-LockpathGroups)
 
-#### [Get-LockpathGroupsDetails](Get-LockpathGroupsDetails)
-
 #### [Get-LockpathUser](Get-LockpathUser)
 
 #### [Get-LockpathUserCount](Get-LockpathUserCount)
 
 #### [Get-LockpathUsers](Get-LockpathUsers)
-
-#### [Get-LockpathUsersDetails](Get-LockpathUsersDetails)
-
-#### [Get-LockpathWorkflow](Get-LockpathWorkflow)
-
-#### [Get-LockpathWorkflows](Get-LockpathWorkflows)
 
 #### [New-LockpathGroup](New-LockpathGroup)
 
