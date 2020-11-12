@@ -24,6 +24,8 @@ The helper cmdlets provide administrative functionality for the module.
 
 #### [Reset-LockpathConfiguration](Reset-LockpathConfiguration)
 
+#### [Send-LockpathKeepAlive](Send-LockpathKeepAlive)
+
 #### [Set-LockpathConfiguration](Set-LockpathConfiguration)
 
 #### [Set-LockpathCredential](Set-LockpathCredential)
