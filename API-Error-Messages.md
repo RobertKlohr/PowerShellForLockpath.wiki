@@ -1,4 +1,22 @@
-﻿# API Error Messages
+﻿# Error Response Messages
+
+## Name is a required field
+
+(CreateGroup, UpdateGroup)
+
+{"Message": "Name is a required field.","StackTrace": null}
+
+## Username is a required field
+
+(CreateUser, UpdateUser)
+
+{"Message": "Username is a required field.","StackTrace": null}
+
+## You must assign at least one Keylight Security Role
+
+(CreateUser, UpdateUser)
+
+{"Message": "You must assign at least one Keylight Security Role.","StackTrace": null}
 
 ## Object reference not set to an instance of an object
 
