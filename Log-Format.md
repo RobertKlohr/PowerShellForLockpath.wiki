@@ -35,7 +35,7 @@ CEF:Version|Device Vendor|Device Product|Device Version|Device Event Class ID|Na
 | :----------------------: | :----------: | :---------: |
 |          Error           |  Very-High   |      9      |
 |         Warning          |     High     |      7      |
-|      Informational       |    Medium    |      5      |
+|       Information        |    Medium    |      5      |
 |         Verbose          |     Low      |      3      |
 |          Debug           |     Low      |      1      |
 
