@@ -16,8 +16,8 @@
 | DeleteRecord                | [Remove-LockpathRecord](Remove-LockpathRecord)                                 |
 | DeleteRecordAttachments     | [Remove-LockpathRecordAttachments](Remove-LockpathRecordAttachments)           |
 | GetAvailableLookupRecords   | [Get-LockpathRecordsAvailableForLookup](Get-LockpathRecordsAvailableForLookup) |
-| GetComponentByAlias         | [Get-LockpathComponentByAlias](Get-LockpathComponentByAlias)                   |
 | GetComponent                | [Get-LockpathComponent](Get-LockpathComponent)                                 |
+| GetComponentByAlias         | [Get-LockpathComponentByAlias](Get-LockpathComponentByAlias)                   |
 | GetComponentList            | [Get-LockpathComponentList](Get-LockpathComponentList)                         |
 | GetDetailRecord             | [Get-LockpathRecordDetail](Get-LockpathRecordDetail)                           |
 | GetDetailRecords            | [Get-LockpathRecordsDetails](Get-LockpathRecordsDetails)                       |
