@@ -8,17 +8,17 @@ CEF:Version|Device Vendor|Device Product|Device Version|Device Event Class ID|Na
 
 ## Header Field Definitions
 
-|         Field         |         Value         | Notes                                                                                                                                                                                                                                                                |
-| :-------------------: | :-------------------: | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-|        Version        |         CEF:0         | Version is the CEF: prefix followed by an integer and identifies the version of the CEF format. The current CEF version is 0 (CEF:0).                                                                                                                                |
-|     Device Vendor     |      (See Notes)      | Device Vendor string that when used with the Device Product, Device Version strings uniquely identify the type of sending device. Defaults to 'git.io/powershellforlockpath' but can be overridden in the configuration to be an internal support organization.      |
-|    Device Product     | PowerShellForLockpath | Device Product string that when used with the Device Vendor, Device Version strings uniquely identify the type of sending device.                                                                                                                                    |
-|    Device Version     |    Module Version     | Device Version string that when used with the Device Vendor, Device Product strings uniquely identify the type of sending device.                                                                                                                                    |
-| Device Event Class ID |   (See table below)   | Device Event Class ID is a unique identifier per event-type. Device Event Class ID identifies the type of event reported.                                                                                                                                            |
-|         Name          |      (See Notes)      | Name is a string representing a human-readable and understandable description of the event. The event name should not contain information that is specifically mentioned in other fields. The message is passed as a parameter on each call to the logging function. |
-|       Serverity       |   (See table below)   | Severity is a string or integer and reflects the importance of the event. The valid string values are Unknown, Low, Medium, High, and Very-High. The valid integer values are 0-3=Low, 4-6=Medium, 7-8=High, and 9-10=Very-High.                                     |
+|         Field         |           Value           | Notes                                                                                                                                                                                                                                                                |
+| :-------------------: | :-----------------------: | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+|        Version        |         **CEF:0**         | Version is the CEF: prefix followed by an integer and identifies the version of the CEF format. The current CEF version is 0 (CEF:0).                                                                                                                                |
+|     Device Vendor     | **PowerShellForLockpath** | Device Vendor string that when used with the Device Product, Device Version strings uniquely identify the type of sending device. Defaults to 'git.io/powershellforlockpath' but can be overridden in the configuration to be an internal support organization.      |
+|    Device Product     |     (See table below)     | Device Product string that when used with the Device Vendor, Device Version strings uniquely identify the type of sending device.                                                                                                                                    |
+|    Device Version     |     *Module Version*      | Device Version string that when used with the Device Vendor, Device Product strings uniquely identify the type of sending device.                                                                                                                                    |
+| Device Event Class ID |      *Function Name*      | Device Event Class ID is a unique identifier per event-type. Device Event Class ID identifies the type of event reported.                                                                                                                                            |
+|         Name          |        (See Notes)        | Name is a string representing a human-readable and understandable description of the event. The event name should not contain information that is specifically mentioned in other fields. The message is passed as a parameter on each call to the logging function. |
+|       Serverity       |     (See table below)     | Severity is a string or integer and reflects the importance of the event. The valid string values are Unknown, Low, Medium, High, and Very-High. The valid integer values are 0-3=Low, 4-6=Medium, 7-8=High, and 9-10=Very-High.                                     |
 
-### Device Event Class ID
+### Device Product Mapping
 
 | PowerShellForLockpath              | Device Event Class ID | Notes |
 | ---------------------------------- | :-------------------: | :---: |
@@ -38,7 +38,6 @@ CEF:Version|Device Vendor|Device Product|Device Version|Device Event Class ID|Na
 |       Information        |     Low      |      3      |
 |         Verbose          |     Low      |      2      |
 |          Debug           |     Low      |      1      |
-
 
 ### Extension
 
