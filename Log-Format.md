@@ -18,6 +18,15 @@ CEF:Version|Device Vendor|Device Product|Device Version|Device Event Class ID|Na
 |         Name          |        (See Notes)        | Name is a string representing a human-readable and understandable description of the event. The event name should not contain information that is specifically mentioned in other fields. The message is passed as a parameter on each call to the logging function. |
 |       Serverity       |     (See table below)     | Severity is a string or integer and reflects the importance of the event. The valid string values are Unknown, Low, Medium, High, and Very-High. The valid integer values are 0-3=Low, 4-6=Medium, 7-8=High, and 9-10=Very-High.                                     |
 
+| Property    | Value                                                                                                                             |
+| ----------- | --------------------------------------------------------------------------------------------------------------------------------- |
+| URL         | http://[instance name]:[port]/ReportService/ExportReport                                                                          |
+| Method      | GET                                                                                                                               |
+| Input       | Id (Integer): The Id of the desired report <br/> File extension CSV, Excel .xlsx, or PDF                                          |
+| Permissions | The authentication account must have Read General Access and Print/Export General Access permissions to the applicable component. |
+| Responses   | The XML and JSON responses will include the exported data in the requested format.                                                |
+
+
 ### Device Product Mapping
 
 | PowerShellForLockpath              | Device Event Class ID | Notes |
