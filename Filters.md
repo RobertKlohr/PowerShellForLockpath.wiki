@@ -1,5 +1,7 @@
 ﻿# Filters
 
+Field aliases in filters are case sensitive.
+
 ## User and Group Filters
 
 Field
