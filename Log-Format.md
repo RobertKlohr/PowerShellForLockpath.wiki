@@ -8,44 +8,24 @@ CEF:Version|Device Vendor|Device Product|Device Version|Device Event Class ID|Na
 
 ## Header Field Definitions
 
-|         Field         |           Value           | Notes                                                                                                                                                                                                                                                                |
-| :-------------------: | :-----------------------: | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-|        Version        |         **CEF:0**         | Version is the CEF: prefix followed by an integer and identifies the version of the CEF format. The current CEF version is 0 (CEF:0).                                                                                                                                |
-|     Device Vendor     | **PowerShellForLockpath** | Device Vendor string that when used with the Device Product, Device Version strings uniquely identify the type of sending device. Defaults to 'git.io/powershellforlockpath' but can be overridden in the configuration to be an internal support organization.      |
-|    Device Product     |     (See table below)     | Device Product string that when used with the Device Vendor, Device Version strings uniquely identify the type of sending device.                                                                                                                                    |
-|    Device Version     |     *Module Version*      | Device Version string that when used with the Device Vendor, Device Product strings uniquely identify the type of sending device.                                                                                                                                    |
-| Device Event Class ID |      *Function Name*      | Device Event Class ID is a unique identifier per event-type. Device Event Class ID identifies the type of event reported.                                                                                                                                            |
-|         Name          |        (See Notes)        | Name is a string representing a human-readable and understandable description of the event. The event name should not contain information that is specifically mentioned in other fields. The message is passed as a parameter on each call to the logging function. |
-|       Serverity       |     (See table below)     | Severity is a string or integer and reflects the importance of the event. The valid string values are Unknown, Low, Medium, High, and Very-High. The valid integer values are 0-3=Low, 4-6=Medium, 7-8=High, and 9-10=Very-High.                                     |
-
-| Property    | Value                                                                                                                             |
-| ----------- | --------------------------------------------------------------------------------------------------------------------------------- |
-| URL         | http://[instance name]:[port]/ReportService/ExportReport                                                                          |
-| Method      | GET                                                                                                                               |
-| Input       | Id (Integer): The Id of the desired report <br/> File extension CSV, Excel .xlsx, or PDF                                          |
-| Permissions | The authentication account must have Read General Access and Print/Export General Access permissions to the applicable component. |
-| Responses   | The XML and JSON responses will include the exported data in the requested format.                                                |
-
-
-### Device Product Mapping
-
-| PowerShellForLockpath              | Device Event Class ID | Notes |
-| ---------------------------------- | :-------------------: | :---: |
-| API Request for Assessment Service |   AssessmentService   |       |
-| API Request for Component Service  |   ComponentService    |       |
-| API Request for Report Service     |     ReportService     |       |
-| API Request for Security Service   |    SecurityService    |       |
-| Private Helper Function Event      |     PrivateHelper     |       |
-| Public Helper Function Event       |     PublicHelper      |       |
+|         Field         |                Value                 | Notes                                                                                                                                                                                                                                                                |
+| :-------------------: | :----------------------------------: | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+|        Version        |              **CEF:0**               | Version is the CEF: prefix followed by an integer and identifies the version of the CEF format. The current CEF version is 0 (CEF:0).                                                                                                                                |
+|     Device Vendor     | **Lockpath** *Supported API Version* | Device Vendor string that when used with the Device Product, Device Version strings uniquely identify the type of sending device. Defaults to 'git.io/powershellforlockpath' but can be overridden in the configuration to be an internal support organization.      |
+|    Device Product     |      **PowerShellForLockpath**       | Device Product string that when used with the Device Vendor, Device Version strings uniquely identify the type of sending device.                                                                                                                                    |
+|    Device Version     |           *Module Version*           | Device Version string that when used with the Device Vendor, Device Product strings uniquely identify the type of sending device.                                                                                                                                    |
+| Device Event Class ID |           *Function Name*            | Device Event Class ID is a unique identifier per event-type. Device Event Class ID identifies the type of event reported.                                                                                                                                            |
+|         Name          |             (See Notes)              | Name is a string representing a human-readable and understandable description of the event. The event name should not contain information that is specifically mentioned in other fields. The message is passed as a parameter on each call to the logging function. |
+|       Serverity       |          (See table below)           | Severity is a string or integer and reflects the importance of the event. The valid string values are Unknown, Low, Medium, High, and Very-High. The valid integer values are 0-3=Low, 4-6=Medium, 7-8=High, and 9-10=Very-High.                                     |
 
 ### Severity Mapping
 
 | PowerShell Logging Level | CEF Severity | CEF Numeric |
 | :----------------------: | :----------: | :---------: |
-|          Error           |     High     |      7      |
-|         Warning          |    Medium    |      5      |
-|       Information        |     Low      |      3      |
-|         Verbose          |     Low      |      2      |
+|          Error           |  Very-High   |      9      |
+|         Warning          |     High     |      7      |
+|       Information        |    Medium    |      5      |
+|         Verbose          |     Low      |      3      |
 |          Debug           |     Low      |      1      |
 
 ### Extension
@@ -106,26 +86,23 @@ Example: Dec 07 2020 21:03:19.335 +00:00
 
 CEF Keys in bold have been implemented in the logging.
 
-| PowerShellForLockpath              | CEF Key Name             | CEF Full Name            | CEF Data Type | CEF Length | Notes                                                                                                                                                         |
-| ---------------------------------- | ------------------------ | ------------------------ | ------------- | ---------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Port of the API                    | dpdt                     | destinationPort          | Integer       | Int32      | The valid port numbers are between 0 and 65535.                                                                                                               |
-| Lockpath API Username              | duser                    | destinationUser          | Sting         | 1024       | Identifies the destination user by name. This is the user associated with the event’s destination. Email addresses are often mapped into the UserName fields. |
-| End of the stopwatch               | end                      | endTime                  | Date          | 32         | The time at which the activity related to the event ended. (See section on date formats.)                                                                     |
-|                                    | filePath                 | filePath                 | String        | 1024       | Full path to the file, including file name itself.                                                                                                            |
-|                                    | fname                    | filename                 | String        | 1024       | Name of the file only (without its path).                                                                                                                     |
-|                                    | fsize                    | fileSize                 | Integer       | Int32      | Size of the file.                                                                                                                                             |
-| API response bytes                 | in                       | bytesIn                  | Integer       | Int32      | Number of bytes transferred inbound, relative to the source to destination relationship, meaning that data was flowing from source to destination.            |
-| Message Passed to Logging Function | **msg**                  | message                  | String        | 1024       | An arbitrary message giving more details about the event.                                                                                                     |
-| API request bytes                  | out                      | bytesOut                 | Integer       | Int32      | Number of bytes transferred outbound, relative to the source to destination relationship, meaning that data was flowing from source to destination.           |
-|                                    | outcome                  | eventOutcome             | String        | 64         | Displays the outcome, usually as ‘success’ or ‘failure’.                                                                                                      |
-| Error Message                      | reason                   | Reason                   | String        | 1024       | The reason an audit event was generated. For example “bad password” or “unknown user”.                                                                        |
-| API URL                            | request                  | requestUrl               | String        | 1024       | In the case of an HTTP request, this field contains the URL accessed including the protocol.                                                                  |
-| UserAgent                          | requestClientApplication | RequestClientApplication | String        | 2014       | The User-Agent associated with the request.                                                                                                                   |
-| Function Name                      | requestContext           | requestContext           | String        | 2048       | Description of the content from which the request originated (for example, HTTP Referrer)                                                                     |
-| API Request Method                 | requestMethod            | requestMethod            | String        | 1024       | The method used to access a URL.                                                                                                                              |
-| Time Stamp of Log Entry            | **rt**                   | deviceReceiptTime        | Date          | 32         | The time at which the event related to the activity was received. (See section on date formats.)                                                              |
-| 'PowerShell'                       | **sourceServiceName**    | sourceServiceName        | String        | 1024       | The service that is responsible for generating this event.                                                                                                    |
-| PowerShell (PWSH.exe) Process Id   | **spid**                 | sourceProcessId          | Integer       | Int32      | The ID of the source process associated with the event.                                                                                                       |
-| Start of the stopwatch             | start                    | startTime                | Date          | 32         | The time when the activity the event referred to started. (See section on date formats.)                                                                      |
-| Username for PowerShell Process    | **suer**                 | sourceUserName           | String        | 1024       | Identifies the source user by name. Email addresses are also mapped into the UserName fields. The sender is a candidate to put into this field.               |
-| FQDN of system running module      | **shost**                | sourceHostName           | String        | 2014       | The format should be a fully qualified domain name (FQDN) associated with the                                                                                 |
+| PowerShellForLockpath               | Source in Module              | CEF Key Name             | CEF Full Name            | CEF Data Type | CEF Length | Notes                                                                                                                                           |
+| ----------------------------------- | ----------------------------- | ------------------------ | ------------------------ | ------------- | ---------- | ----------------------------------------------------------------------------------------------------------------------------------------------- |
+| Lockpath API service endpoint       | *Calling Function*            | destinationServiceName   | destinationServiceName   | String        | 1024       | AssessmentService, ComponentService, ReportingService or SecurityService                                                                        |
+| End of the stopwatch                | *Calling Function*            | end                      | endTime                  | Date          | 32         | The time at which the activity related to the event ended. (See section on date formats.)                                                       |
+| Path to file for any file operation | *Calling Function*            | filePath                 | filePath                 | String        | 1024       | Full path to the file, including file name itself.                                                                                              |
+| Filename for any file operation     | *Calling Function*            | fname                    | filename                 | String        | 1024       | Name of the file only (without its path).                                                                                                       |
+| File size for any file operation    | *Calling Function*            | fsize                    | fileSize                 | Integer       | Int32      | Size of the file.                                                                                                                               |
+| The body of POST or DELETE API call | *Calling Function*            | msg                      | message                  | String        | 1024       | An arbitrary message giving more details about the event. Multi-line entries can be produced by using \n as the new line separator.             |
+| Result of Invoke-LockpathRestMethod | *Calling Function*            | outcome                  | eventOutcome             | String        | 64         | Displays the outcome, usually as ‘success’ or ‘failure’.                                                                                        |
+| Error Message                       | *Calling Function*            | reason                   | Reason                   | String        | 1024       | The reason an audit event was generated. For example “bad password” or “unknown user”.                                                          |
+| API URL                             | *Calling Function*            | request                  | requestUrl               | String        | 1024       | In the case of an HTTP request, this field contains the URL accessed including the protocol.                                                    |
+| UserAgent                           | *Script Configuration Object* | requestClientApplication | RequestClientApplication | String        | 2014       | The User-Agent associated with the request.                                                                                                     |
+| Cookies                             | *Script Configuration Object* | requestCookies           | requestCookies           | String        | 1024       | Cookies associated with the request.                                                                                                            |
+| API Request Method                  | *Calling Function*            | requestMethod            | requestMethod            | String        | 1024       | The method used to access a URL.                                                                                                                |
+| Time Stamp of Log Entry             | Write-LockpathLog Function    | **rt**                   | deviceReceiptTime        | Date          | 32         | The time at which the event related to the activity was received. (See section on date formats.)                                                |
+| 'PowerShell'                        | *Script Configuration Object* | **sourceServiceName**    | sourceServiceName        | String        | 1024       | The service that is responsible for generating this event.                                                                                      |
+| PowerShell (PWSH.exe) Process Id    | *Script Configuration Object* | **spid**                 | sourceProcessId          | Integer       | Int32      | The ID of the source process associated with the event.                                                                                         |
+| Username for PowerShell Process     | *Script Configuration Object* | **suer**                 | sourceUserName           | String        | 1024       | Identifies the source user by name. Email addresses are also mapped into the UserName fields. The sender is a candidate to put into this field. |
+| FQDN of system running module       | *Script Configuration Object* | **shost**                | sourceHostName           | String        | 2014       | The format should be a fully qualified domain name (FQDN) associated with the                                                                   |
+| Start of the stopwatch              | *Calling Function*            | start                    | startTime                | Date          | 32         | The time when the activity the event referred to started. (See section on date formats.)                                                        |
